@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/benchmarklab.tsx","./src/components/sabotagepanel.tsx","./src/components/telemetrypanel.tsx","./src/components/topologycanvas.tsx","./src/engine/benchmark.ts","./src/engine/prng.ts","./src/engine/solver.test.ts","./src/engine/solver.ts","./src/engine/topology.ts","./src/engine/types.ts"],"version":"5.8.3"}
