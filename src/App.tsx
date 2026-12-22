@@ -275,37 +275,37 @@ export default function App() {
             <nav className="flex items-center gap-1">
               <button
                 onClick={() => setViewMode('live')}
-                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${
-                  viewMode === 'live'
-                    ? 'bg-[#1c1c1c] text-white border border-white/15'
-                    : 'text-[#a3a3a3] hover:text-white border border-transparent'
-                }`}
+                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${viewMode === 'live'
+                  ? 'bg-[#1c1c1c] text-white border border-white/15'
+                  : 'text-[#a3a3a3] hover:text-white border border-transparent'
+                  }`}
               >
                 <Activity size={16} strokeWidth={1.5} className="text-[#737373]" />
                 <span>Live map</span>
               </button>
               <button
                 onClick={() => setViewMode('twin')}
-                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${
-                  viewMode === 'twin'
-                    ? 'bg-[#1c1c1c] text-white border border-white/15'
-                    : 'text-[#a3a3a3] hover:text-white border border-transparent'
-                }`}
+                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${viewMode === 'twin'
+                  ? 'bg-[#1c1c1c] text-white border border-white/15'
+                  : 'text-[#a3a3a3] hover:text-white border border-transparent'
+                  }`}
               >
                 <Columns2 size={16} strokeWidth={1.5} className="text-[#737373]" />
                 <span>Twin comparison</span>
               </button>
               <button
                 onClick={() => setViewMode('benchmark')}
-                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${
-                  viewMode === 'benchmark'
-                    ? 'bg-[#1c1c1c] text-white border border-white/15'
-                    : 'text-[#a3a3a3] hover:text-white border border-transparent'
-                }`}
+                className={`btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer ${viewMode === 'benchmark'
+                  ? 'bg-[#1c1c1c] text-white border border-white/15'
+                  : 'text-[#a3a3a3] hover:text-white border border-transparent'
+                  }`}
               >
                 <BarChart3 size={16} strokeWidth={1.5} className="text-[#737373]" />
                 <span>Seeded benchmark</span>
               </button>
+              <span className='btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer text-[#a3a3a3] hover:text-white border border-transparent'>
+                <a href="https://github.com/sandeep-codes-7/ble-mesh/releases/tag/release" target="_blank">BLE mesh</a>
+              </span>
             </nav>
           </div>
 
@@ -331,11 +331,10 @@ export default function App() {
 
             <button
               onClick={() => setSabotageMode((s) => !s)}
-              className={`btn-press btn-dark-depth h-9 flex items-center gap-2 px-3 rounded-lg text-xs font-medium border cursor-pointer ${
-                sabotageMode
-                  ? 'bg-white text-black border-white'
-                  : 'bg-[#1c1c1c] text-white border-white/10 hover:bg-[#262626]'
-              }`}
+              className={`btn-press btn-dark-depth h-9 flex items-center gap-2 px-3 rounded-lg text-xs font-medium border cursor-pointer ${sabotageMode
+                ? 'bg-white text-black border-white'
+                : 'bg-[#1c1c1c] text-white border-white/10 hover:bg-[#262626]'
+                }`}
             >
               <Scissors
                 size={16}
@@ -356,9 +355,8 @@ export default function App() {
               className="btn-press btn-dark-depth h-9 flex items-center gap-2 px-3 rounded-lg text-xs font-medium bg-[#1c1c1c] hover:bg-[#262626] text-white border border-white/10 cursor-pointer"
             >
               <span
-                className={`h-1.5 w-1.5 rounded-full ${
-                  autoHeal ? 'bg-white' : 'border border-[#a3a3a3] bg-transparent'
-                }`}
+                className={`h-1.5 w-1.5 rounded-full ${autoHeal ? 'bg-white' : 'border border-[#a3a3a3] bg-transparent'
+                  }`}
               />
               <span>{autoHeal ? 'Auto-heal' : 'Staged demo'}</span>
             </button>
@@ -366,11 +364,10 @@ export default function App() {
             {/* Primary monochrome action */}
             <button
               onClick={handleTriggerAutonomousReroute}
-              className={`btn-press h-9 flex items-center gap-2 px-4 rounded-lg text-xs font-medium bg-white hover:bg-[#e5e5e5] text-black cursor-pointer ${
-                autonomousWorld.pendingAutonomousRecovery
-                  ? 'ring-2 ring-white/50 ring-offset-2 ring-offset-black'
-                  : ''
-              }`}
+              className={`btn-press h-9 flex items-center gap-2 px-4 rounded-lg text-xs font-medium bg-white hover:bg-[#e5e5e5] text-black cursor-pointer ${autonomousWorld.pendingAutonomousRecovery
+                ? 'ring-2 ring-white/50 ring-offset-2 ring-offset-black'
+                : ''
+                }`}
             >
               <Zap size={16} strokeWidth={1.5} />
               <span>Trigger reroute</span>
@@ -505,11 +502,10 @@ export default function App() {
                     <button
                       key={preset.id}
                       onClick={() => handleApplyPreset(preset.id)}
-                      className={`btn-press h-8 px-3 rounded-lg text-xs font-medium border cursor-pointer ${
-                        activePresetId === preset.id
-                          ? 'bg-white text-black border-white'
-                          : 'bg-[#0a0a0a] text-[#a3a3a3] border-white/10 hover:text-white'
-                      }`}
+                      className={`btn-press h-8 px-3 rounded-lg text-xs font-medium border cursor-pointer ${activePresetId === preset.id
+                        ? 'bg-white text-black border-white'
+                        : 'bg-[#0a0a0a] text-[#a3a3a3] border-white/10 hover:text-white'
+                        }`}
                     >
                       {preset.name}
                     </button>
