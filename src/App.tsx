@@ -304,7 +304,7 @@ export default function App() {
                 <span>Seeded benchmark</span>
               </button>
               <span className='btn-press h-8 flex items-center gap-2 px-3 rounded-lg text-xs font-medium cursor-pointer text-[#a3a3a3] hover:text-white border border-transparent'>
-                <a href="https://github.com/sandeep-codes-7/ble-mesh/releases/tag/release" target="_blank">BLE mesh</a>
+                <a href="https://github.com/sandeep-codes-7/ble-mesh/releases" target="_blank">BLE mesh</a>
               </span>
             </nav>
           </div>
